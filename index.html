@@ -3050,7 +3050,7 @@ var OAK_VERIFIED = {"type":"FeatureCollection","features":[{"type":"Feature","pr
         var fixCount = metadata.fix_count || Object.keys(deerData).reduce(function(total, id){
           return total + deerData[id].length;
         }, 0);
-        status.textContent = Number(collarCount).toLocaleString() + ' collars \u00b7 ' +
+        status.textContent = Number(collarCount).toLocaleString() + ' collars · ' +
           Number(fixCount).toLocaleString() + ' fixes loaded.';
         deerLoadRequest = null;
         if (deerOn) drawDeer();
@@ -4365,7 +4365,7 @@ var OAK_VERIFIED = {"type":"FeatureCollection","features":[{"type":"Feature","pr
   };
 
   // ---------------- Show only the controls relevant to where you're looking ----------------
-  // Panther, dryness and the FIRMS fire points are Florida-only datasets.
+  // Panther, deer, dryness and the FIRMS fire points are Florida-only datasets.
   function inMontana(){ return map.getCenter().lng < -100; }
 
   function updateRegionalControls(){

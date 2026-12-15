@@ -1,0 +1,50 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Build Florida Parcel Overview",
+			"type": "shell",
+			"command": ".\\.venv\\Scripts\\python.exe",
+			"args": [
+				"-u",
+				"tools\\build_fl_parcel_overviews.py"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Subtract Managed Lands from Florida Overview",
+			"type": "shell",
+			"command": ".\\.venv\\Scripts\\python.exe",
+			"args": [
+				"-u",
+				"tools\\subtract_fl_managed_lands.py"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Scan Florida Public Parcel Tiles",
+			"type": "shell",
+			"command": ".\\.venv\\Scripts\\python.exe",
+			"args": [
+				"-u",
+				"tools\\filter_fl_public_parcel_tiles.py",
+				"--check"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Remove Florida Public Parcel Tiles",
+			"type": "shell",
+			"command": ".\\.venv\\Scripts\\python.exe",
+			"args": [
+				"-u",
+				"tools\\filter_fl_public_parcel_tiles.py"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		}
+	]
+}
